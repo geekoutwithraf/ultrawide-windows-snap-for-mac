@@ -31,7 +31,7 @@ You can mix them: one column split, the other two full. Portrait screens are lef
 Needs macOS, Python 3 (or `uv`) and Rectangle (`brew install --cask rectangle`, then open it once).
 
 ```bash
-git clone https://github.com/maldonador8/ultrawide-windows-snap-for-mac.git
+git clone https://github.com/geekoutwithraf/ultrawide-windows-snap-for-mac.git
 cd ultrawide-windows-snap-for-mac
 ./install.sh
 ```
